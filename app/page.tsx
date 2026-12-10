@@ -174,22 +174,29 @@ export default function HomePage() {
               Una trayectoria construida desde la autenticidad.
             </h2>
             <div className="divider" />
-            <p style={{ color: "#A89880", lineHeight: 1.9, marginBottom: "20px", fontSize: "0.95rem" }}>
-              Soy Miriam Tenorio Velazco, empresaria, autora y mujer en proceso de transformación. Después de tocar fondo, decidí reconstruir mi vida desde la fe, la disciplina y la verdad. No fue fácil. No fue rápido. Pero fue real.
-            </p>
-            <p style={{ color: "#A89880", lineHeight: 1.9, marginBottom: "20px", fontSize: "0.95rem" }}>
-              Hoy, más de diez meses después de tomar la decisión más valiente de mi vida — dejar el alcohol — puedo decir que el avance no siempre es visible para todos, pero es completamente real para mí.
-            </p>
-            <p style={{ color: "#A89880", lineHeight: 1.9, marginBottom: "28px", fontSize: "0.95rem" }}>
-              Escribí mi primer libro, recuperé a mi familia y encontré mi propósito: inspirar a otras mujeres a que vuelvan a empezar, sin importar desde dónde están comenzando.
-            </p>
-            <ul style={{ listStyle: "none", marginBottom: "36px" }}>
+            {[
+              "Soy Miriam Tenorio Velazco, empresaria, autora y mujer en proceso de transformación. Después de tocar fondo, decidí reconstruir mi vida desde la fe, la disciplina y la verdad. No fue fácil. No fue rápido. Pero fue real.",
+              "Tomé una de las decisiones más valientes de mi vida: dejar el alcohol. Y hoy puedo decir que el avance no siempre es visible para todos, pero es completamente real para mí.",
+              "Escribí mi primer libro, recuperé a mi familia y encontré mi propósito: inspirar a otras mujeres y jóvenes a que vuelvan a empezar, sin importar desde dónde están comenzando.",
+              "Nadie puede utilizar mi pasado en mi contra cuando yo ya hice las paces con él.",
+              "Si hoy alguien quiere señalar las decisiones que tomé, los caminos que elegí, las veces que me equivoqué o aquello que no salió como esperaba, esa carga ya no me pertenece.",
+              "Mi historia y yo estamos en paz.",
+              "Si en mi proceso lastimé a alguien, de corazón lo siento. Si me equivoqué, lo reconozco y lo asumo con humildad.",
+              "No justifico mis tropiezos, pero tampoco permito que mis errores de ayer definan a la mujer que soy hoy.",
+              "Hay un universo de distancia entre la mujer que antes sobrevivía y la mujer que hoy construye su vida con fe, disciplina, conciencia y propósito.",
+              "Nunca es demasiado tarde para cambiar, reinventarse y volver a empezar.",
+              "Lo más extraordinario de mi transformación no es lo que perdí, sino todo lo que recuperé.",
+              "No reniego de la mujer que fui. La abrazo, la perdono y le agradezco haber resistido hasta encontrar el camino de regreso a sí misma y a Dios.",
+              "Mi pasado es parte de mi historia, pero no es dueño de mi futuro.",
+              "Primero el SER y después el HACER.",
+            ].map((p, i) => (
+              <p key={i} style={{ color: "#A89880", lineHeight: 1.9, marginBottom: "16px", fontSize: "0.95rem" }}>{p}</p>
+            ))}
+            <ul style={{ listStyle: "none", marginBottom: "36px", marginTop: "8px" }}>
               {[
                 "Doctoranda en Administración Pública",
                 "Directora General — Secretaría de Bienestar Guerrero",
                 "Candidata a Diputada Local — MORENA Distrito 7",
-                "Docente universitaria UAGro",
-                "Autora publicada en Amazon KDP",
               ].map((item, i) => (
                 <li key={i} style={{ display: "flex", alignItems: "flex-start", gap: "12px", marginBottom: "12px", color: "#A89880", fontSize: "0.9rem" }}>
                   <span style={{ color: "#C9A96E", marginTop: "2px", flexShrink: 0 }}>—</span>
